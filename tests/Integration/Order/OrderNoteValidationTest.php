@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace App\Tests\Integration\Order;
 
 use App\Entity\Order\Order;
@@ -7,7 +9,7 @@ use PHPUnit\Framework\TestCase;
 use Symfony\Component\Validator\Validation;
 use Symfony\Component\Validator\Validator\ValidatorInterface;
 
-class OrderNoteValidationTest extends TestCase
+final class OrderNoteValidationTest extends TestCase
 {
     private ValidatorInterface $validator;
 
