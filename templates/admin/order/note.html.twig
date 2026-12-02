@@ -1,0 +1,28 @@
+{% set form = this.form %}
+<div class="card mb-3">
+    <div class="card-header">
+        <div class="card-title">
+            {{ 'order.note.header'|trans }}
+        </div>
+    </div>
+    {{ form_start(form) }}
+    <div class="card-body">
+        <div class="row">
+            {{ form_widget(form.note, {
+                attr: {
+                    class: 'form-control',
+                    rows: 12,
+                    placeholder: 'order.note.header',
+                }
+            }) }}
+        </div>
+        <div class="row">
+            <button type="submit" class="btn">
+                {{ 'order.note.save'|trans }}
+            </button>
+        </div>
+
+        {{ form_end(form) }}
+    </div>
+</div>
+
